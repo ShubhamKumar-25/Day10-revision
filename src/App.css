@@ -1,0 +1,16 @@
+*{
+  margin: 0;
+  padding: 0;
+  background-color: rgb(173, 172, 172);
+  color: rgb(17, 17, 17);
+}
+
+.mode{
+  height: 60px;
+  width: 120px;
+  font-size: 40px;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  border-radius: 5px;
+}
